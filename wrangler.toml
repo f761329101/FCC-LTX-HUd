@@ -1,0 +1,8 @@
+﻿name = "jasna-ltx"
+compatibility_date = "2026-11-20"
+pages_build_output_dir = "."
+
+[[kv_namespaces]]
+binding = "FCC-LTX-KV"
+id = "00aa0ac39d42427cba186002841e1ee4"
+preview_id = "00aa0ac39d42427cba186002841e1ee4"
